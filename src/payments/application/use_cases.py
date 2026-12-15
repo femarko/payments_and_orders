@@ -16,7 +16,7 @@ from payments.domain.errors import NotFoundError
 from payments.domain.enums import (
     PaymentType,
 )
-from payments.application.dto import (
+from payments.shared.dto import (
     TResponse,
     PaymentParams,
     MessageResponse

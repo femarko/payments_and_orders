@@ -17,7 +17,7 @@ from payments.application.use_cases import (
     RefundPayment,
     BaseUseCase,
 )
-from payments.application.dto import (
+from payments.shared.dto import (
     MessageResponse,
     PaymentParams
 )

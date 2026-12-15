@@ -42,7 +42,7 @@ def test_payment_and_order_repos_successfully_add_and_get_by_id():
         payment_type=PaymentType.ACQUIRING,
         money=Money(Decimal("100"), Currency.RUB),
     )
-    order_repo= OrderRepo(
+    order_repo = OrderRepo(
         session=session,
         to_model=order_to_model,
         to_entity=order_to_entity,
